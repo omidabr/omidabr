@@ -1,6 +1,6 @@
 # Omid Abolahrari
 
-MSc in Applied Economics (University of Padova, 2026, 110/110 cum laude) and BSc in Computer Science (Sharif University of Technology). I clean, model and present data to answer economic and business questions, and I am looking for data analytics roles in Europe.
+MSc in Applied Economics (University of Padova, 2026) and BSc in Computer Science (Sharif University of Technology). I clean, model and present data to answer economic and business questions.
 
 [LinkedIn](https://www.linkedin.com/in/omidabolahrari)
 
@@ -8,7 +8,6 @@ MSc in Applied Economics (University of Padova, 2026, 110/110 cum laude) and BSc
 
 - **Programming:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, SQL (MySQL), Java, MATLAB
 - **Analysis and visualisation:** Power BI, Power Query, Excel, Stata, EViews
-- **Other:** Git, LaTeX
 
 ## Projects
 
